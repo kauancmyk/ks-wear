@@ -1,0 +1,28 @@
+body {
+    background: #111;
+    color: #fff;
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+header {
+    text-align: center;
+    padding: 30px;
+}
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+.card {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+}
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
